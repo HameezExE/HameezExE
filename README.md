@@ -1,7 +1,7 @@
 <img align="center" src="https://github.com/HameezExE/HameezExE/blob/main/HeaderGH.png">
 
 <div align="center">
-  <a href="https://hameezexe.github.io" target="_blank">
+  <a href="https://hameez.dev" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-151515?logo=hashicorp&logoColor=6B2EE4&style=for-the-badge" alt="Portfolio Website" />
   </a>
   <a href="https://linkedin.com/in/HameezExE" target="_blank">
@@ -23,7 +23,7 @@
 
 # 👨‍💻 About Me
 
-⚡ I love crafting Elevated Web Experiences.<br>🔭 I’m currently working on a simple yet powerful & customizable markdown blog.<br>🌱 I’m currently learning Next.js & Express.js.
+⚡ I love crafting Elevated Web Experiences.<br>🔭 I’m currently working on a customizable markdown blog and publishing tech insights on <a href="https://siliconecho.eu.cc">Silicon Echo</a>.<br>🌱 I’m currently learning Next.js & Express.js.
 
 ## 💻 Tech Stack
 
